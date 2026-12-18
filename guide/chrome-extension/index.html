@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>크롬 확장 프로그램을 파일로 직접 설치하기 | 말끔 스튜디오</title>
+<meta name="description" content="압축을 풀어 크롬에 불러오는 순서와, 설치한 뒤 주의할 점입니다.">
+<meta property="og:title" content="크롬 확장 프로그램을 파일로 직접 설치하기 | 말끔 스튜디오">
+<meta property="og:description" content="압축을 풀어 크롬에 불러오는 순서와, 설치한 뒤 주의할 점입니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://malkkeum-studio.github.io/guide/chrome-extension/">
+<link rel="canonical" href="https://malkkeum-studio.github.io/guide/chrome-extension/">
+<link rel="icon" href="../../assets/icon-malkkeum.svg">
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+<header class="top wrap">
+  <a class="brand" href="../../index.html"><img src="../../assets/icon-malkkeum.svg" alt="" width="32" height="32">말끔 스튜디오</a>
+  <nav aria-label="주 메뉴"><a href="../../index.html#apps">프로그램</a><a href="../../guide/index.html">도움말</a><a href="../../support/index.html">후원</a></nav>
+</header>
+<main id="main">
+<article class="wrap prose"><h1>크롬 확장 프로그램을 파일로 직접 설치하기</h1><p class="lead">압축을 풀어 크롬에 불러오는 순서와, 설치한 뒤 주의할 점입니다.</p><p>웹 스토어를 거치지 않은 확장 프로그램은 크롬의 개발자 모드로 설치합니다. 엣지와 웨일도 메뉴 이름만 조금 다르고 순서는 같습니다.</p>
+<h2>설치하기</h2>
+<ol>
+<li>받은 ZIP 파일의 압축을 풉니다. 이 폴더는 계속 써야 하므로 문서 폴더처럼 지우지 않을 곳에 두세요.</li>
+<li>주소창에 <code>chrome://extensions</code>를 입력해 엽니다.</li>
+<li>오른쪽 위의 <b>개발자 모드</b>를 켭니다.</li>
+<li><b>압축해제된 확장 프로그램을 로드합니다</b>를 누르고, 압축을 푼 폴더를 고릅니다. <code>manifest.json</code> 파일이 바로 보이는 폴더여야 합니다.</li>
+</ol>
+<p>주소창 옆 퍼즐 모양 아이콘을 누르고 말끔을 고정해 두면, 차단한 개수를 보고 사이트별로 켜고 끌 수 있습니다.</p>
+<h2>개발자 모드를 켜도 되나요?</h2>
+<p>개발자 모드는 스토어 밖의 확장 프로그램도 설치할 수 있게 하는 설정입니다. 켜는 것만으로 위험해지지는 않지만, 출처를 모르는 확장 프로그램은 설치하지 마세요. 확장 프로그램은 방문하는 페이지를 읽고 바꿀 수 있습니다.</p>
+<h2>새 버전으로 바꾸기</h2>
+<p>직접 설치한 확장 프로그램은 크롬이 자동으로 업데이트하지 않습니다. 말끔은 새 버전이 나오면 팝업에 알려 줍니다. 새 파일을 받아 같은 폴더에 덮어쓴 다음, <code>chrome://extensions</code>에서 말끔의 새로고침 버튼을 누르세요.</p>
+<h2>페이지가 이상하게 보일 때</h2>
+<p>말끔 팝업에서 <b>이 사이트에서 차단 켜기</b>를 끄고 새로고침해 보세요. 그러면 나아지는 사이트는 차단 목록과 충돌한 것입니다.</p>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <p>말끔 스튜디오는 혼자 만들고 무료로 나누는 작은 프로그램 모음입니다.</p>
+  <p><a href="../../privacy/index.html">개인정보 처리 안내</a><a href="mailto:kyose1000@gmail.com">문의 kyose1000@gmail.com</a></p>
+</div></footer>
+</body>
+</html>
