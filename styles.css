@@ -114,6 +114,8 @@ pre { background: #eef3f1; padding: 14px 16px; border-radius: 8px; overflow-x: a
 .list li { padding: 20px 0; border-top: 1px solid var(--line); margin: 0 !important; }
 .list a { font-size: 1.15rem; font-weight: 700; } .list p { color: var(--soft); }
 .give li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.qr { flex-basis: 100%; margin: 16px 0 0; display: flex; align-items: center; gap: 20px; color: var(--soft); }
+.qr img { border: 1px solid var(--line); border-radius: 12px; }
 .adslot { margin-top: 64px; min-height: 280px; } .adslot p { font-size: .85rem; color: var(--soft); }
 
 .foot { border-top: 1px solid var(--line); padding-block: 32px; font-size: .92rem; color: var(--soft); }
@@ -124,6 +126,7 @@ pre { background: #eef3f1; padding: 14px 16px; border-radius: 8px; overflow-x: a
 @media (max-width: 820px) {
   .hero, .app { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .hero { padding-block: 24px 64px; }
+  .qr { display: none; }
   .panel { min-height: 0; padding: 28px 22px; }
   .feats, .soon ul { grid-template-columns: minmax(0, 1fr); }
   .facts div { grid-template-columns: 1fr; gap: 2px; }
