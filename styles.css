@@ -73,6 +73,7 @@ figcaption { margin-top: 12px; font-size: .9rem; color: var(--soft); }
 .panel.blue { background: var(--sky); }
 .panel:has(.big-icon) { justify-items: center; }
 .panel.violet { background: #ececfb; } .panel.violet .steps li::before { color: #4a45b8; }
+.panel.cyan { background: #e2f4f8; } .panel.cyan .steps li::before { color: #08708a; }
 .panel.red .steps li::before { color: #ff8a80; }
 .soon { padding-block: 40px; border-top: 1px solid var(--line); }
 .soon ul { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 40px 56px; }
