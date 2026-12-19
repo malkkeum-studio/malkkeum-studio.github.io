@@ -39,20 +39,28 @@ h2 { font-size: clamp(1.75rem, 3.5vw, 2.6rem); }
 .wait { color: var(--soft); } .wait b { color: var(--ink); margin-right: 8px; }
 
 /* 첫 화면 */
-main:has(.hero) > .wrap { width: min(880px, 100% - 40px); }
 .hero { display: grid; gap: 10px; padding-block: clamp(32px, 5vw, 64px) clamp(20px, 2.6vw, 34px); }
 .hero h1 { font-size: clamp(1.9rem, 4vw, 2.9rem); }
-.apps { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
-.apps li { position: relative; display: grid; grid-template-columns: 60px 1fr auto 8.2rem; align-items: center; gap: 4px 24px; padding: 20px 0; border-top: 1px solid var(--line); scroll-margin-top: 20px; }
-.apps li div a { font-size: 1.3rem; font-weight: 700; letter-spacing: -.02em; text-decoration: none; }
+.intro { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(28px, 5vw, 72px); align-items: center; padding-block: clamp(26px, 3vw, 40px); border-top: 1px solid var(--line); scroll-margin-top: 12px; }
+.intro > div { display: grid; gap: 10px; }
+.intro h2 { display: flex; align-items: center; gap: 14px; font-size: 1.6rem; }
+.intro h2 a { text-decoration: none; } .intro h2 a:hover { text-decoration: underline; }
+.intro p { color: var(--soft); } .intro p b { color: var(--ink); font-size: 1.15rem; font-weight: 650; }
+.intro .get { margin-top: 12px; }
+.look { display: block; height: clamp(230px, 24vw, 310px); border-radius: 14px; overflow: hidden; padding: 28px 28px 0; }
+.look img { width: auto; max-width: min(100%, 520px); margin-inline: auto; border-radius: 8px 8px 0 0; box-shadow: 0 14px 34px #00000045; transition: translate .25s ease-out; }
+.look .only-icon { width: 110px; margin-top: 50px; border-radius: 26px; }
+#malkkeum .look img, #recorder .look img { max-width: min(78%, 340px); border-radius: 8px; }
+.look:hover img { translate: 0 -5px; }
+.apps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; }
+.apps li { position: relative; display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 18px; padding: 14px 0; border-top: 1px solid var(--line); }
+.apps li img { width: 44px; }
+.apps li div a { font-size: 1.08rem; font-weight: 700; text-decoration: none; }
 .apps li div a::after { content: ""; position: absolute; inset: 0; } /* 줄 어디를 눌러도 앱 페이지로 간다 */
 .apps li:hover div a { text-decoration: underline; }
-.apps p { color: var(--soft); line-height: 1.5; }
-.apps span { color: var(--soft); font-size: .95rem; }
-.apps .btn { position: relative; text-align: center; padding-inline: 10px; }
-.soon { padding-top: clamp(48px, 6vw, 80px); }
+.apps p { color: var(--soft); font-size: .95rem; line-height: 1.5; } .apps span { color: var(--soft); font-size: .88rem; }
+.soon { padding-top: clamp(36px, 4vw, 56px); border-top: 1px solid var(--line); }
 .soon h2 { font-size: 1.4rem; margin-bottom: 14px; }
-.soon .apps li { grid-template-columns: 44px 1fr auto; padding: 12px 0; } .soon .apps li div a { font-size: 1.08rem; }
 .end { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 40px; padding-block: clamp(36px, 4vw, 52px) clamp(44px, 5vw, 64px); color: var(--soft); }
 /* 숫자가 늦게 와도 화면이 밀리지 않게 자리는 처음부터 잡아 둔다 */
 .tally { visibility: hidden; display: flex; flex-wrap: wrap; gap: 4px 24px; min-height: 1.7rem; }
@@ -179,9 +187,8 @@ pre { background: var(--code); padding: 14px 16px; border-radius: 8px; overflow-
   .pair { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .film { grid-template-columns: repeat(8, 1fr); gap: 3px; padding: 12px 5px; } .film svg:nth-child(-n+4) { display: none; }
   .mark { --w: 50%; } [data-n="2"] .mark { --w: 25%; } [data-n="8"] .mark { --w: 100%; }
-  .apps li { grid-template-columns: 52px 1fr auto; gap: 2px 14px; padding: 16px 0; } .apps li div a { font-size: 1.15rem; } .apps p { font-size: .95rem; }
-  .apps .btn { padding: 9px 13px; font-size: .95rem; } .apps span { font-size: .88rem; }
-  #apps li span { grid-area: 2 / 2; } #apps .btn { grid-area: 1 / 3 / 3; } #apps li img { grid-row: 1 / 3; width: 52px; }
+  .intro { grid-template-columns: minmax(0, 1fr); gap: 20px; } .look { height: 220px; padding: 22px 22px 0; } .intro h2 { font-size: 1.4rem; }
+  .apps { grid-template-columns: minmax(0, 1fr); }
   .qr { display: none; }
   .feats, .keys { grid-template-columns: minmax(0, 1fr); }
   .facts div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
