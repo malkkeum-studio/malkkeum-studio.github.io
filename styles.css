@@ -49,7 +49,7 @@ h2 { font-size: clamp(1.75rem, 3.5vw, 2.6rem); }
   .hero > .wrap { grid-template-columns: 1fr auto; align-items: end; }
   .hero h1 { grid-column: 1 / -1; }
 }
-.panes { display: grid; grid-template-columns: 1fr 1.75fr 1fr; height: clamp(380px, 40vw, 600px); }
+.panes { display: grid; grid-template-columns: var(--cols); height: clamp(380px, 40vw, 600px); }
 .pane { position: relative; overflow: hidden; color: #fff; text-decoration: none; padding: 26px clamp(20px, 2.4vw, 40px); display: flex; flex-direction: column; gap: 24px; }
 .pane > span:first-child { display: grid; line-height: 1.4; }
 .pane > span b { font-size: 1.25rem; font-weight: 700; }
@@ -58,6 +58,8 @@ h2 { font-size: clamp(1.75rem, 3.5vw, 2.6rem); }
 .pane:hover > img, .pane:hover .w-rec { translate: 0 -8px; }
 .pane:focus-visible { outline: 3px solid #fff; outline-offset: -8px; }
 .w-popup { width: 100%; max-width: 330px; border-radius: 10px; margin: auto; }
+.w-shot { width: 100%; max-width: 760px; border-radius: 10px 10px 0 0; margin: auto auto -40px; }
+.w-icon { width: 130px; margin: auto; border-radius: 30px; }
 .w-editor { width: 118%; max-width: none; border-radius: 10px 0 0 0; }
 .w-rec { display: block; width: 100%; max-width: 380px; margin-inline: auto; border-radius: 8px 8px 0 0; overflow: hidden; background: #fafafa; color: #1b1b1b; padding-bottom: 26px; }
 .w-rec i { display: block; font: 400 13px/1 "Malgun Gothic", sans-serif; padding: 12px 14px; background: #fff; }
@@ -191,7 +193,7 @@ pre { background: var(--code); padding: 14px 16px; border-radius: 8px; overflow-
   .app-head, .why .wrap, .more-info > section { grid-template-columns: minmax(0, 1fr); }
   .panes { grid-template-columns: minmax(0, 1fr); height: auto; }
   .pane { height: 330px; padding: 22px 20px; gap: 20px; }
-  .w-popup { margin: 0 auto; max-width: 290px; } .w-editor { width: 165%; } .w-rec { max-width: 290px; } .w-popup, .w-editor, .w-rec { margin-block: 0; }
+  .w-popup { margin: 0 auto; max-width: 290px; } .w-editor, .w-shot { width: 165%; max-width: none; } .w-rec { max-width: 290px; } .w-popup, .w-editor, .w-shot, .w-rec { margin-block: 0; }
   .video button { padding: 11px 18px; font-size: .95rem; gap: 8px; } .video button i { display: none; } .video video { border-radius: 10px; }
   .pair { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .film { grid-template-columns: repeat(8, 1fr); gap: 3px; padding: 12px 5px; } .film svg:nth-child(-n+4) { display: none; }
