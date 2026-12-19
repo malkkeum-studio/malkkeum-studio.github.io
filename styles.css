@@ -49,6 +49,7 @@ h2 { font-size: clamp(1.75rem, 3.5vw, 2.6rem); }
 .intro .get { margin-top: 12px; }
 .look { display: block; height: clamp(230px, 24vw, 310px); border-radius: 14px; overflow: hidden; padding: 28px 28px 0; }
 .look img { width: auto; max-width: min(100%, 520px); margin-inline: auto; border-radius: 8px 8px 0 0; box-shadow: 0 14px 34px #00000045; transition: translate .25s ease-out; }
+.look .scene { width: 100%; height: 100%; margin: 0; border-radius: 0; box-shadow: none; object-fit: cover; object-position: top; }
 .look .only-icon { width: 110px; margin-top: 50px; border-radius: 26px; }
 #malkkeum .look img, #recorder .look img { max-width: min(78%, 340px); border-radius: 8px; }
 .look:hover img { translate: 0 -5px; }
