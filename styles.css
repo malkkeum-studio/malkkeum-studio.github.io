@@ -64,6 +64,9 @@ h2 { font-size: clamp(1.75rem, 3.5vw, 2.6rem); }
 .field { color: #fff; padding-block: clamp(36px, 5.5vw, 76px); }
 .field figcaption, .note { font-size: .95rem; }
 .note { margin-top: 22px; }
+.shot { max-width: 920px; margin-inline: auto; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 20px 44px #00000038; }
+.shot figcaption { margin-top: 18px; }
 .big-icon { margin-inline: auto; border-radius: 43px; box-shadow: 0 20px 44px #00000038; }
 
 .video { max-width: 1020px; margin-inline: auto; }
