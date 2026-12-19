@@ -2,13 +2,13 @@
   color-scheme: light dark;
   --paper: #fff; --ink: #15181a; --soft: #5a6166; --line: #e3e5e6; --code: #f1f2f3;
   --btn: #15181a; --btn-ink: #fff;
-  --green: #0b8265; --cyan: #087d9a; --red: #d23a40; --blue: #256fd0; --violet: #5f4fc8; --orange: #b95a0c; --plum: #a03b81;
+  --green: #0b8265; --cyan: #087d9a; --red: #d23a40; --blue: #256fd0; --violet: #5f4fc8; --orange: #b95a0c; --plum: #a03b81; --leaf: #4f8018;
   font: 400 17px/1.7 "Wanted Sans Variable", "Wanted Sans", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
   color: var(--ink); background: var(--paper);
 }
 @media (prefers-color-scheme: dark) {
   :root { --paper: #131516; --ink: #f2f3f3; --soft: #a7adb1; --line: #2e3235; --code: #212426; --btn: #f2f3f3; --btn-ink: #15181a;
-    --green: #0a6e56; --cyan: #086880; --red: #b03136; --blue: #1f5cae; --violet: #5041aa; --orange: #9c4c0a; --plum: #863069; }
+    --green: #0a6e56; --cyan: #086880; --red: #b03136; --blue: #1f5cae; --violet: #5041aa; --orange: #9c4c0a; --plum: #863069; --leaf: #426b14; }
 }
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
@@ -53,7 +53,7 @@ h2 { font-size: clamp(1.75rem, 3.5vw, 2.6rem); }
 .w-rec { display: block; width: 100%; max-width: 380px; margin-inline: auto; border-radius: 8px 8px 0 0; overflow: hidden; background: #fafafa; color: #1b1b1b; padding-bottom: 26px; }
 .w-rec i { display: block; font: 400 13px/1 "Malgun Gothic", sans-serif; padding: 12px 14px; background: #fff; }
 .green { background: var(--green); } .cyan { background: var(--cyan); } .red { background: var(--red); }
-.blue { background: var(--blue); } .violet { background: var(--violet); } .orange { background: var(--orange); } .plum { background: var(--plum); }
+.blue { background: var(--blue); } .violet { background: var(--violet); } .orange { background: var(--orange); } .plum { background: var(--plum); } .leaf { background: var(--leaf); }
 
 /* 프로그램 소개 */
 .app { scroll-margin-top: 0; }
