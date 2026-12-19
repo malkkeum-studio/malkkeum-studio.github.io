@@ -30,3 +30,27 @@ for (const v of videos) {
   v.addEventListener('play', () => { for (const o of videos) if (o !== v) o.pause(); });
   v.addEventListener('ended', () => { if (document.fullscreenElement) return; v.load(); rest(true); });
 }
+
+// 첫 화면 방문자 수. 광고 차단기가 막거나 서버가 쉬면 아무것도 보이지 않는다.
+const tally = document.querySelector('.tally');
+if (tally) {
+  // 아직 한 번도 세지 않은 항목은 404 로 오므로 0 으로 본다
+  const read = async (path, query = '') => {
+    const r = await fetch(`https://${tally.dataset.account}.goatcounter.com/counter/${path}.json${query}`);
+    if (!r.ok && r.status !== 404) throw new Error(r.status);
+    return Number(String((await r.json()).count).replace(/\D/g, ''));
+  };
+  const show = (name, n) => {
+    const dd = tally.querySelector(`[data-count="${name}"]`);
+    dd.textContent = n.toLocaleString('ko-KR');
+    dd.parentElement.hidden = false;
+  };
+  Promise.all([read('/', '?start=week'), read('/')]).then(([week, all]) => {
+    if (!all) return;
+    show('week', week);
+    show('all', all);
+    tally.classList.add('on');
+    return Promise.all(tally.dataset.downloads.split(' ').filter(Boolean).map((id) => read(`download-${id}`)))
+      .then((each) => { const sum = each.reduce((a, b) => a + b, 0); if (sum) show('downloads', sum); });
+  }).catch(() => {});
+}
