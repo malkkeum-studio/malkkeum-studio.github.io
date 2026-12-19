@@ -2,13 +2,13 @@
   color-scheme: light dark;
   --paper: #fff; --ink: #15181a; --soft: #5a6166; --line: #e3e5e6; --code: #f1f2f3;
   --btn: #15181a; --btn-ink: #fff;
-  --green: #0b8265; --cyan: #087d9a; --red: #d23a40; --blue: #256fd0; --violet: #5f4fc8; --orange: #b95a0c;
+  --green: #0b8265; --cyan: #087d9a; --red: #d23a40; --blue: #256fd0; --violet: #5f4fc8; --orange: #b95a0c; --plum: #a03b81;
   font: 400 17px/1.7 "Wanted Sans Variable", "Wanted Sans", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
   color: var(--ink); background: var(--paper);
 }
 @media (prefers-color-scheme: dark) {
   :root { --paper: #131516; --ink: #f2f3f3; --soft: #a7adb1; --line: #2e3235; --code: #212426; --btn: #f2f3f3; --btn-ink: #15181a;
-    --green: #0a6e56; --cyan: #086880; --red: #b03136; --blue: #1f5cae; --violet: #5041aa; --orange: #9c4c0a; }
+    --green: #0a6e56; --cyan: #086880; --red: #b03136; --blue: #1f5cae; --violet: #5041aa; --orange: #9c4c0a; --plum: #863069; }
 }
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
@@ -53,7 +53,7 @@ h2 { font-size: clamp(1.75rem, 3.5vw, 2.6rem); }
 .w-rec { display: block; width: 100%; max-width: 380px; margin-inline: auto; border-radius: 8px 8px 0 0; overflow: hidden; background: #fafafa; color: #1b1b1b; padding-bottom: 26px; }
 .w-rec i { display: block; font: 400 13px/1 "Malgun Gothic", sans-serif; padding: 12px 14px; background: #fff; }
 .green { background: var(--green); } .cyan { background: var(--cyan); } .red { background: var(--red); }
-.blue { background: var(--blue); } .violet { background: var(--violet); } .orange { background: var(--orange); }
+.blue { background: var(--blue); } .violet { background: var(--violet); } .orange { background: var(--orange); } .plum { background: var(--plum); }
 
 /* 프로그램 소개 */
 .app { scroll-margin-top: 0; }
@@ -65,6 +65,18 @@ h2 { font-size: clamp(1.75rem, 3.5vw, 2.6rem); }
 .field figcaption, .note { font-size: .95rem; }
 .note { margin-top: 22px; }
 .big-icon { margin-inline: auto; border-radius: 43px; box-shadow: 0 20px 44px #00000038; }
+
+.video { max-width: 1020px; margin-inline: auto; }
+.video > div { position: relative; }
+.video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 14px; box-shadow: 0 20px 52px #00000045; }
+.video button { position: absolute; left: 50%; top: 42%; translate: -50% -50%; width: max-content; display: flex; align-items: center; gap: 12px; padding: 17px 28px; border: 0; border-radius: 99px; background: #15181a; color: #fff; font: inherit; font-size: 1.12rem; font-weight: 700; line-height: 1.2; white-space: nowrap; cursor: pointer; box-shadow: 0 10px 30px #00000059; }
+.video button[hidden] { display: none; }
+.video button:hover { background: #000; } .video button:focus-visible { outline: 4px solid #fff; outline-offset: 3px; border-radius: 99px; }
+.video button i { font-style: normal; } .video button span { font-weight: 450; font-size: .92rem; opacity: .85; }
+.video figcaption { margin-top: 16px; }
+.video details { margin-top: 10px; } .video summary { cursor: pointer; width: max-content; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; } .video details p { margin-top: 8px; max-width: 44em; }
+.video summary:focus-visible { outline-color: #fff; }
+.video + * { margin-top: clamp(48px, 7vw, 96px); }
 
 .browser { border-radius: 12px; overflow: hidden; background: #fff; color: #23201c; box-shadow: 0 24px 56px #00000040; }
 .bar { display: flex; align-items: center; gap: 7px; padding: 11px 14px; background: #e9ebec; }
@@ -168,6 +180,7 @@ pre { background: var(--code); padding: 14px 16px; border-radius: 8px; overflow-
   .panes { grid-template-columns: minmax(0, 1fr); height: auto; }
   .pane { height: 330px; padding: 22px 20px; gap: 20px; }
   .w-popup { margin: 0 auto; max-width: 290px; } .w-editor { width: 165%; } .w-rec { max-width: 290px; } .w-popup, .w-editor, .w-rec { margin-block: 0; }
+  .video button { padding: 11px 18px; font-size: .95rem; gap: 8px; } .video button i { display: none; } .video video { border-radius: 10px; }
   .pair { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .film { grid-template-columns: repeat(8, 1fr); gap: 3px; padding: 12px 5px; } .film svg:nth-child(-n+4) { display: none; }
   .mark { --w: 50%; } [data-n="2"] .mark { --w: 25%; } [data-n="8"] .mark { --w: 100%; }
