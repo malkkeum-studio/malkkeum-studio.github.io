@@ -36,6 +36,12 @@ h2 { font-size: clamp(1.75rem, 3.5vw, 2.6rem); }
 .more { font-weight: 650; }
 .get { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
 .meta { font-size: .9rem; color: var(--soft); }
+.report { display: grid; gap: 20px; max-width: 620px; margin-block: 8px 36px; }
+.report label { display: grid; gap: 7px; font-weight: 650; }
+.report :is(select, textarea, input) { width: 100%; padding: 11px 13px; border: 1px solid var(--soft); border-radius: 8px; background: transparent; color: var(--ink); font: inherit; font-weight: 400; }
+.report option { color: #15181a; background: #fff; } .report textarea { resize: vertical; }
+.report .btn { justify-self: start; border: 0; font: inherit; font-weight: 650; cursor: pointer; } .report .btn:disabled { opacity: .5; cursor: default; }
+.report p { margin: 0; } .report [role=status]:empty { display: none; }
 .wait { color: var(--soft); } .wait b { color: var(--ink); margin-right: 8px; }
 
 /* 첫 화면 */
