@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>갤럭시·안드로이드 광고 차단 방법 3가지 | 말끔 스튜디오</title>
+<meta name="description" content="휴대폰 설정(DNS)만으로 막기, 삼성 인터넷 광고 차단기, 앱 광고까지 막기를 비교하고 안 될 때 볼 것을 정리했습니다.">
+<meta property="og:title" content="갤럭시·안드로이드 광고 차단 방법 3가지 | 말끔 스튜디오">
+<meta property="og:description" content="휴대폰 설정(DNS)만으로 막기, 삼성 인터넷 광고 차단기, 앱 광고까지 막기를 비교하고 안 될 때 볼 것을 정리했습니다.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="말끔 스튜디오">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://malkkeum-studio.github.io/guide/android-ad-block/">
+<meta property="og:image" content="https://malkkeum-studio.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://malkkeum-studio.github.io/guide/android-ad-block/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"갤럭시·안드로이드 광고 차단 방법 3가지","description":"휴대폰 설정(DNS)만으로 막기, 삼성 인터넷 광고 차단기, 앱 광고까지 막기를 비교하고 안 될 때 볼 것을 정리했습니다.","datePublished":"2026-12-23T00:00:00+09:00","inLanguage":"ko","author":{"@type":"Organization","name":"말끔 스튜디오","url":"https://malkkeum-studio.github.io/"},"publisher":{"@type":"Organization","name":"말끔 스튜디오","url":"https://malkkeum-studio.github.io/"},"mainEntityOfPage":"https://malkkeum-studio.github.io/guide/android-ad-block/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"말끔 스튜디오","item":"https://malkkeum-studio.github.io/"},{"@type":"ListItem","position":2,"name":"도움말","item":"https://malkkeum-studio.github.io/guide/"},{"@type":"ListItem","position":3,"name":"갤럭시·안드로이드 광고 차단 방법 3가지","item":"https://malkkeum-studio.github.io/guide/android-ad-block/"}]}]}</script>
+<link rel="icon" href="../../assets/icon-malkkeum.svg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
+<link rel="stylesheet" href="../../styles.css?v=c463eb5375">
+<script src="../../site.js?v=f68c0b1d8b" defer></script>
+<script data-goatcounter="https://malkkeum.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../index.html"><img src="../../assets/icon-malkkeum.svg" alt="" width="30" height="30">말끔 스튜디오</a>
+  <nav aria-label="주 메뉴"><a href="../../index.html#apps">프로그램</a><a href="../../guide/index.html">도움말</a><a href="../../support/index.html">후원</a></nav>
+</div></header>
+<main id="main">
+<article class="wrap prose"><h1>갤럭시·안드로이드 광고 차단 방법 3가지</h1><p class="lead">휴대폰 설정(DNS)만으로 막기, 삼성 인터넷 광고 차단기, 앱 광고까지 막기를 비교하고 안 될 때 볼 것을 정리했습니다.</p><p>광고가 어디에 나오는지에 따라 맞는 방법이 다릅니다. 인터넷을 볼 때만 거슬린다면 브라우저만, 게임이나 다른 앱에서도 나온다면 폰 전체에서 막아야 합니다.</p>
+<table><thead><tr><th>방법</th><th>막는 곳</th><th>특징</th></tr></thead><tbody>
+<tr><td>프라이빗 DNS</td><td>폰 전체</td><td>앱을 깔지 않음. 잘못 막힌 주소를 골라 풀기 어려움</td></tr>
+<tr><td>삼성 인터넷 광고 차단기</td><td>삼성 인터넷만</td><td>광고가 있던 빈자리까지 잘 지움</td></tr>
+<tr><td>광고 차단 앱</td><td>폰 전체</td><td>특정 앱만 빼거나, 막힌 주소를 보고 풀 수 있음</td></tr>
+</tbody></table>
+<h2>1. 앱 없이: 프라이빗 DNS</h2>
+<p>주소를 찾아 주는 서버를 광고를 거르는 곳으로 바꾸는 방법입니다. 안드로이드 9 이상에서 됩니다.</p>
+<ol>
+<li>갤럭시는 <b>설정</b> → <b>연결</b> → <b>기타 연결 설정</b> → <b>프라이빗 DNS</b>로 들어갑니다. 다른 폰은 설정에서 ‘DNS’를 검색하세요.</li>
+<li><b>프라이빗 DNS 제공업체 호스트 이름</b>을 고르고 <code>dns.adguard-dns.com</code>을 적습니다. AdGuard가 운영하는 무료 서버입니다.</li>
+<li>저장하고, 쓰던 앱을 닫았다가 다시 엽니다.</li>
+</ol>
+<p>접속하는 사이트 이름을 그 회사 서버에 물어보게 된다는 점은 알아 두세요. 와이파이에 따라 인터넷이 안 되면 <b>자동</b>으로 되돌리면 됩니다.</p>
+<h2>2. 인터넷만: 삼성 인터넷 광고 차단기</h2>
+<ol>
+<li>삼성 인터넷의 메뉴에서 <b>광고 차단기</b>를 찾습니다. 버전에 따라 부가 기능이나 확장 기능 안에 있습니다.</li>
+<li>목록에서 하나를 골라 설치하고 켭니다. 여러 개를 켜면 느려질 수 있으니 하나면 충분합니다.</li>
+</ol>
+<p>크롬 앱에는 이런 기능이 없습니다. 크롬을 쓴다면 1번이나 3번 방법을 쓰세요.</p>
+<h2>3. 앱 광고까지: 말끔 안드로이드</h2>
+<p><a href="../../apps/android/index.html">말끔 안드로이드</a>는 폰 안에서만 동작하는 가상 VPN으로 광고 주소를 막는 무료 앱입니다. 국내 광고 회사 주소도 들어 있습니다.</p>
+<ol>
+<li>앱을 열고 <b>켜기</b>를 누른 뒤 VPN 연결 요청을 허용합니다.</li>
+<li>평소처럼 앱과 인터넷을 씁니다.</li>
+<li>잘 안 되는 앱이 있으면 <b>차단에서 뺄 앱</b>에 넣습니다.</li>
+</ol>
+<p>플레이 스토어가 아니라 파일로 설치합니다. 처음이라면 <a href="../../guide/android-apk/index.html">APK 설치 방법</a>을 먼저 보세요. 프라이빗 DNS를 특정 서버로 정해 두었다면 <b>자동</b>으로 바꿔야 합니다.</p>
+<h2>그래도 남는 광고</h2>
+<ul>
+<li><b>유튜브, 인스타그램:</b> 광고가 영상이나 글과 같은 곳에서 와서 위의 세 방법으로는 막기 어렵습니다.</li>
+<li><b>앱이 보내는 광고 알림:</b> 알림을 길게 눌러 그 앱의 알림을 끄세요.</li>
+<li><b>잠금 화면이나 바탕 화면에 갑자기 뜨는 광고:</b> 최근에 깐 앱이 띄우는 경우가 많습니다. 의심되는 앱을 지우는 것이 먼저입니다.</li>
+<li><b>보면 보상을 주는 광고:</b> 광고를 막으면 보상도 나오지 않습니다. 필요할 때만 잠시 끄세요.</li>
+</ul>
+<h2>이 글에 나온 프로그램</h2><ul class="apps used"><li><img src="../../assets/icon-android.svg" alt="" width="60" height="60"><div><a href="../../apps/android/index.html">말끔 안드로이드</a><p>폰 전체에서 광고를 막습니다</p></div><span>안드로이드</span></li></ul></article>
+</main>
+<footer class="foot"><div class="wrap">
+  <p><b>말끔 스튜디오</b>혼자 만들고 무료로 나눕니다.</p>
+  <p><a href="../../guide/index.html">도움말</a><a href="../../support/index.html">후원</a><a href="../../report/index.html">문제 알리기</a><a href="../../privacy/index.html">개인정보 처리 안내</a><a href="mailto:kyose1000@gmail.com">kyose1000@gmail.com</a></p>
+</div></footer>
+</body>
+</html>
