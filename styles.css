@@ -207,3 +207,6 @@ pre { background: var(--code); padding: 14px 16px; border-radius: 8px; overflow-
 @media (max-width: 420px) { .top nav { gap: 20px; } h1 { font-size: 8.1vw; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, ::before, ::after { transition: none !important; } }
 .prose .shot { margin: 26px 0; } .prose .shot img { width: 100%; max-height: none; border: 1px solid var(--line); box-shadow: none; } .prose .shot figcaption { margin-top: 10px; font-size: .92rem; } .prose .shot + p { margin-top: 26px; } main > .prose .shot + h2 { margin-top: 48px; }
+
+.about table td:first-child, .about table th:first-child { width: 34%; white-space: normal; }
+.app-text .more + .more { margin-left: 18px; }
