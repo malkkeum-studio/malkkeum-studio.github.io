@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>디스코드 채팅 읽어 주는 봇, 내 서버에 직접 만드는 방법 | 말끔 스튜디오</title>
+<title>디스코드 TTS 봇 만들기: 채팅 읽어 주는 내 봇 | 말끔 스튜디오</title>
 <meta name="description" content="코딩 없이 내 이름의 디스코드 봇을 만들어 채팅을 한국어로 읽게 하는 방법입니다. 토큰을 어디서 복사하는지, 안 될 때 무엇을 볼지 정리했습니다.">
-<meta property="og:title" content="디스코드 채팅 읽어 주는 봇, 내 서버에 직접 만드는 방법 | 말끔 스튜디오">
+<meta property="og:title" content="디스코드 TTS 봇 만들기: 채팅 읽어 주는 내 봇 | 말끔 스튜디오">
 <meta property="og:description" content="코딩 없이 내 이름의 디스코드 봇을 만들어 채팅을 한국어로 읽게 하는 방법입니다. 토큰을 어디서 복사하는지, 안 될 때 무엇을 볼지 정리했습니다.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="말끔 스튜디오">
@@ -14,10 +14,11 @@
 <meta property="og:image" content="https://malkkeum-studio.github.io/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://malkkeum-studio.github.io/guide/discord-bot/">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"디스코드 채팅 읽어 주는 봇, 내 서버에 직접 만드는 방법","description":"코딩 없이 내 이름의 디스코드 봇을 만들어 채팅을 한국어로 읽게 하는 방법입니다. 토큰을 어디서 복사하는지, 안 될 때 무엇을 볼지 정리했습니다.","datePublished":"2026-12-19T00:00:00+09:00","inLanguage":"ko","author":{"@type":"Organization","name":"말끔 스튜디오","url":"https://malkkeum-studio.github.io/","sameAs":["https://blog.naver.com/malkkeumstudio"]},"publisher":{"@type":"Organization","name":"말끔 스튜디오","url":"https://malkkeum-studio.github.io/","sameAs":["https://blog.naver.com/malkkeumstudio"]},"mainEntityOfPage":"https://malkkeum-studio.github.io/guide/discord-bot/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"말끔 스튜디오","item":"https://malkkeum-studio.github.io/"},{"@type":"ListItem","position":2,"name":"도움말","item":"https://malkkeum-studio.github.io/guide/"},{"@type":"ListItem","position":3,"name":"디스코드 채팅 읽어 주는 봇, 내 서버에 직접 만드는 방법","item":"https://malkkeum-studio.github.io/guide/discord-bot/"}]}]}</script>
+<link rel="alternate" type="application/rss+xml" title="말끔 스튜디오 도움말" href="https://malkkeum-studio.github.io/rss.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"디스코드 TTS 봇 만들기: 채팅 읽어 주는 내 봇","description":"코딩 없이 내 이름의 디스코드 봇을 만들어 채팅을 한국어로 읽게 하는 방법입니다. 토큰을 어디서 복사하는지, 안 될 때 무엇을 볼지 정리했습니다.","datePublished":"2026-12-19T00:00:00+09:00","dateModified":"2026-12-25T00:00:00+09:00","inLanguage":"ko","author":{"@type":"Organization","name":"말끔 스튜디오","url":"https://malkkeum-studio.github.io/","sameAs":["https://blog.naver.com/malkkeumstudio"]},"publisher":{"@type":"Organization","name":"말끔 스튜디오","url":"https://malkkeum-studio.github.io/","sameAs":["https://blog.naver.com/malkkeumstudio"]},"mainEntityOfPage":"https://malkkeum-studio.github.io/guide/discord-bot/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"말끔 스튜디오","item":"https://malkkeum-studio.github.io/"},{"@type":"ListItem","position":2,"name":"도움말","item":"https://malkkeum-studio.github.io/guide/"},{"@type":"ListItem","position":3,"name":"디스코드 TTS 봇 만들기: 채팅 읽어 주는 내 봇","item":"https://malkkeum-studio.github.io/guide/discord-bot/"}]}]}</script>
 <link rel="icon" href="../../assets/icon-malkkeum.svg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
-<link rel="stylesheet" href="../../styles.css?v=b44f410012">
+<link rel="stylesheet" href="../../styles.css?v=298627a9c6">
 <script src="../../site.js?v=f68c0b1d8b" defer></script>
 <script data-goatcounter="https://malkkeum.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </head>
@@ -28,7 +29,7 @@
   <nav aria-label="주 메뉴"><a href="../../index.html#apps">프로그램</a><a href="../../guide/index.html">도움말</a><a href="../../support/index.html">후원</a></nav>
 </div></header>
 <main id="main">
-<article class="wrap prose"><h1>디스코드 채팅 읽어 주는 봇, 내 서버에 직접 만드는 방법</h1><p class="lead">코딩 없이 내 이름의 디스코드 봇을 만들어 채팅을 한국어로 읽게 하는 방법입니다. 토큰을 어디서 복사하는지, 안 될 때 무엇을 볼지 정리했습니다.</p><p>공용 봇을 초대하면 간단하지만, 사람이 몰리면 느려지거나 어느 날 서비스가 끝나기도 합니다. 내 봇을 만들면 내 서버만 쓰고, 이름과 프로필 사진도 마음대로 정할 수 있습니다. 대신 봇을 켜 둔 컴퓨터가 꺼지면 봇도 멈춥니다.</p>
+<article class="wrap prose"><h1>디스코드 TTS 봇 만들기: 채팅 읽어 주는 내 봇</h1><p class="lead">코딩 없이 내 이름의 디스코드 봇을 만들어 채팅을 한국어로 읽게 하는 방법입니다. 토큰을 어디서 복사하는지, 안 될 때 무엇을 볼지 정리했습니다.</p><p>공용 봇을 초대하면 간단하지만, 사람이 몰리면 느려지거나 어느 날 서비스가 끝나기도 합니다. 내 봇을 만들면 내 서버만 쓰고, 이름과 프로필 사진도 마음대로 정할 수 있습니다. 대신 봇을 켜 둔 컴퓨터가 꺼지면 봇도 멈춥니다.</p>
 <p>말끔톡으로는 5분쯤 걸립니다. 봇은 서버를 관리하는 사람 한 명만 만들면 되고, 다른 사람은 아무것도 설치하지 않아도 채팅을 들을 수 있습니다.</p>
 <h2>1. 디스코드에서 봇 만들기</h2>
 <ol>
@@ -59,7 +60,7 @@
 </table>
 <h2>채팅 글은 어디로 가나요</h2>
 <p>기본 목소리는 채팅 글을 Microsoft나 Google의 음성 서비스로 보내 소리로 바꿉니다. 서버 사람들에게 미리 알려 주세요. 글을 밖으로 보내고 싶지 않다면 윈도우에 들어 있는 ‘해미’나, 말끔톡 설정에서 받는 ‘성우’ 목소리를 쓰면 됩니다. 두 가지는 봇을 켠 컴퓨터 안에서만 소리를 만듭니다.</p>
-<h2>이 글에 나온 프로그램</h2><ul class="apps used"><li><img src="../../assets/icon-talk.svg" alt="" width="60" height="60"><div><a href="../../apps/talk/index.html">말끔톡</a><p>디스코드 채팅을 읽고 캐릭터를 움직입니다</p></div><span>윈도우</span></li></ul></article>
+<h2>이 글에 나온 프로그램</h2><ul class="apps used"><li><img src="../../assets/icon-talk.svg" alt="" width="60" height="60"><div><a href="../../apps/talk/index.html">말끔톡</a><p>디스코드 채팅을 읽고 캐릭터를 움직입니다</p></div><span>윈도우</span></li></ul><h2>함께 보면 좋은 글</h2><ul class="reads"><li><a href="../../guide/discord-video-size/index.html">디스코드 영상 용량 줄이기: 파일이 커서 안 올라갈 때</a></li><li><a href="../../guide/instant-replay/index.html">게임 하이라이트 저장: 방금 지나간 장면 녹화하는 방법</a></li><li><a href="../../guide/record-screen/index.html">컴퓨터 화면 녹화하는 법: 윈도우 단축키와 소리 포함 녹화</a></li></ul></article>
 </main>
 <footer class="foot"><div class="wrap">
   <p><b>말끔 스튜디오</b>혼자 만들고 무료로 나눕니다.</p>
